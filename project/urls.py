@@ -27,4 +27,5 @@ urlpatterns = [
     path("edit/<int:pk>/", views.edit_item, name="edit"),
     path("delete/<int:pk>/", views.delete_item, name="delete"),
     path("payment/", views.payment, name="payment"),
+     path('payment-status', views.payment_status, name='payment-status')
 ]
